@@ -9,4 +9,4 @@ The full installer for Windows and another platforms can be download [here](http
 
 ## Using Python on Windows
 
-This page contains almost everything necessary to understand how to install and configure Python on Windows environment. It's important to read completely because there are some details that you will need later like how to make the tool available to all users or, customize your installation.
+[This page](https://docs.python.org/3/using/windows.html#) contains almost everything necessary to understand how to install and configure Python on Windows environment. It's important to read completely because there are some details that you will need later like how to make the tool available to all users or, customize your installation.
